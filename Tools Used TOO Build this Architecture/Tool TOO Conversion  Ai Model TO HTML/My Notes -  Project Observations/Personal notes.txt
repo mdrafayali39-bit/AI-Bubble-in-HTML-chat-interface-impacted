@@ -1,0 +1,8 @@
+Personal notes
+this was an experiment the main tools that were use was ChatGPT, Gemini, Claude Ai,
+
+Rules for each of them Gemini played expensive roles in helping me writing the binary code and solving any other external problems that were happening once the final embedded model was inside the HTML file.
+
+Cloud AI and ChatGPT board played significant roles in creating this custom launchers this launchers essentially converts any models into binary code and directly embeds it inside the HTML template which is there in all the 4 launchers the most secure launcher is version 2 the second launcher the output produced by the second launcher was used and was manually modified DHTML file was manually modified heavily by Gemini and me after extensive research and limitations of running such a project within a browser's sandbox ram environment the main issue is that the model is too big
+
+conclusion the end HTML file Does not work in the browser due to large data chunks inside it as a result until a suitable solution cannot be found this repository will contain the record of this experimentation which was done as a research project for a dissertation report
